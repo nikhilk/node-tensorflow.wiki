@@ -11,3 +11,5 @@ This will link to content describing how you can use the functionality as it is 
 # Developing and contributing
 
 This section will describe the basics from building and running the code, and how you can contribute via issues, samples, and of course features.
+
+More to come ... in the mean time [some short-term stuff](Short-team-Stuff)
